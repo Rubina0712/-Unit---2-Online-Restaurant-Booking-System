@@ -1,0 +1,91 @@
+/* BODY STYLING */
+body {
+    background-color: wheat;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+    animation: fadeInBody 1s ease-in;
+}
+
+/* FADE-IN ANIMATION FOR BODY */
+@keyframes fadeInBody {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* HEADING */
+h1 {
+    color: black;
+    margin-bottom: 20px;
+    animation: slideDown 1s ease-out;
+}
+
+/* SLIDE-DOWN ANIMATION FOR HEADING */
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* NAVIGATION LINKS */
+nav a {
+    text-decoration: none;
+    color: gray;
+    margin: 0 10px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* HOVER EFFECT FOR NAV LINKS */
+nav a:hover {
+    background-color: #ff6600;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* NAV LINK UNDERLINE ANIMATION */
+nav a::after {
+    content: '';
+    display: block;
+    margin: auto;
+    height: 2px;
+    width: 0px;
+    background: white;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* PARAGRAPHS */
+p {
+    margin-top: 15px;
+    font-size: 16px;
+    line-height: 1.6;
+    animation: fadeInText 1.2s ease-in;
+}
+
+/* FADE-IN TEXT */
+@keyframes fadeInText {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* IMAGES */
+img {
+    width: 60%;
+    margin: 15px auto;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
